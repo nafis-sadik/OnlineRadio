@@ -2,10 +2,12 @@
   "name": "online-radio",
   "version": "0.0.1",
   "private": true,
+  "homepage": "https://nafis-sadik.github.io/OnlineRadio/",
   "scripts": {
     "ng": "ng",
     "start": "ng serve --open",
     "build": "ng build",
+    "build:gh-pages": "ng build --configuration production --base-href /OnlineRadio/",
     "watch": "ng build --watch",
     "test": "ng test"
   },
