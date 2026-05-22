@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "Angular.ng-template",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "johnpapa.angular-essentials"
+  ]
+}
