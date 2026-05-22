@@ -20,21 +20,21 @@ export class AppComponent implements OnInit, OnDestroy {
   playList: RadioChannel[] = [
     {
       url: "http://stream.zeno.fm/8wv4d8g4344tv",
-      thumb: "/assets/radio-today.webp",
+      thumb: "assets/radio-today.webp",
       channelName: "Radio Today",
       slogan: "The 1st & #1 Private Radio Station",
       frequency: "89.6",
     },
     // {
     //   url: "http://stream.zeno.fm/8wv4d8g4344tv",
-    //   thumb: "/assets/abc-radio.webp",
+    //   thumb: "assets/abc-radio.webp",
     //   channelName: "ABC Radio",
     //   slogan: "FRV BLV (nobodycars remux)",
     //   frequency: "89.6",
     // },
     {
       url: "https://stream.zenolive.com/umq9q5uuva5tv",
-      thumb: "/assets/radio-shadhin.jpg",
+      thumb: "assets/radio-shadhin.jpg",
       channelName: "Radio Shadhin",
       slogan: "Relax Company and Cocock",
       frequency: "92.4",
@@ -48,14 +48,14 @@ export class AppComponent implements OnInit, OnDestroy {
     // },
     {
       url: "https://stream-28.zeno.fm/ybf1umk1k18uv?zs=7096ADwvQBSF6jP1CKhueQ",
-      thumb: "/assets/radio-bhumi.png",
+      thumb: "assets/radio-bhumi.png",
       channelName: "Radio Bhumi",
       slogan: "",
       frequency: "92.8",
     },
     {
       url: "https://play.dhakafm904.com/",
-      thumb: "/assets/dhaka-fm.png",
+      thumb: "assets/dhaka-fm.png",
       channelName: "Dhaka FM",
       slogan: "",
       frequency: "90.4",
@@ -93,7 +93,7 @@ export class AppComponent implements OnInit, OnDestroy {
     // },
     {
       url: "blob:https://spicefmbd.com/e81099e1-5430-4c22-86e3-078cc88f8b2f",
-      thumb: "/assets/spice-fm.png",
+      thumb: "assets/spice-fm.png",
       channelName: "Spice FM BD",
       slogan: "",
       frequency: "96.4",
@@ -114,7 +114,7 @@ export class AppComponent implements OnInit, OnDestroy {
     // },
     {
       url: "https://play.radioamber.com/;mp3",
-      thumb: "/assets/radio-amber.png",
+      thumb: "assets/radio-amber.png",
       channelName: "Radio Amber",
       slogan: "",
       frequency: "102.4",
